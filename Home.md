@@ -1,4 +1,5 @@
 Welcome to the libsass-net wiki!
 
-Useful pages : 
-ChangeLog :
+##Useful pages
+
+[Change log](https://github.com/darrenkopp/libsass-net/wiki/Change-Log) 
