@@ -12,7 +12,7 @@ the instalation will take care of adding `.scss` http handler to you `Web.config
 
 2) Adding a bundle
 ```csharp
- bundles.Add(new StyleBundle("~/Content/css").Include(
+ bundles.Add(new SassBundle("~/Content/css").Include(
            "~/sass/site.scss"));
 ```
 
