@@ -5,7 +5,7 @@ Using LibSass-net is fairly easy and the most basic setup is composed of 2 steps
 1) Installation
 Simply execute this command in your package management console: 
 ```
-Install-Package libsassnet
+Install-Package libsassnet.Web
 ```
 the instalation will take care of adding `.scss` http handler to you `Web.config`
 
